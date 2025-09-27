@@ -1,0 +1,52 @@
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+#myvid{
+  position: fixed;
+  min-height: 100%;
+  min-width: 100%;
+  z-index: -999;
+  top:0;
+  left:0;
+  object-fit: cover;
+}
+body {
+  background-color: rgba(225, 225, 225, 0.5);
+height:70%;
+  width: 70%;
+  margin:  50px auto
+ border-raduis 20px;
+  padding: 20px;
+}
+h1,p{
+  text-align:left;
+  margin:auto
+}
+label{
+  display:block;
+  margin:1em;
+}
+input,select{
+  width:100%;
+  padding:10px;
+  border-radius:1px;
+  border:1px solid #ccc;
+  margin:10px 0;
+  background-color:#f0f0f0;
+}
+input[type= "radio"],
+  input[type= "checkbox"]{
+    width:auto;
+    display:inline-block;
+  }
+input[type="submit"],input[type="reset"]{
+  background-color:sandybrown;
+  border-color:sandybrown
+}
+input[type="submit"]:hover,input[type="reset"]:hover {
+  background-color: #ff9933;
+  border-color: #ff9933;
+  cursor: pointer
+}

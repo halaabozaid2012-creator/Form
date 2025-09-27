@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+  <body>
+    <form action="">
+      <div>
+        <h1>Prepare your next trip with me..</h1>
+        <p>
+          Please take a moment to get in touch, i will get back for you shortly
+        </p>
+        <video autoplay muted loop id="myVid">
+          <source src="videoBG3.mp4" type="video/mp4">
+        </video>
+        <div>
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            required
+            placeholder="Enter Your name"/>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input
+            type="text"
+            name="mail"
+            id="email"
+            required
+            placeholder="Enter Your email"/>
+        </div>
+        <div>
+          <label for="phone">Phone number</label>
+          <input
+            type="tel"
+            name="phone"
+            id="phone"
+            required
+            placeholder="Enter Your phone number"/>
+        </div>
+        <div>
+          <label for="gender">Gender</label>
+         <div>
+            <input type="radio" id="male" name="gender" value="male"/>
+            <label class="inline_label" for="male">Male</label>
+          </div>
+          <div>
+            <input type="radio" id="female" name="gender" value="female"/>
+            <label class="inline_label" for="female">Female</label>
+          </div>
+        </div>
+        <div>
+          <label for="ldate">Arriving Date</label>
+          <input type="date" name="date" id="date"/>
+        </div>
+        <div>
+          <label for="ldate">Departure Date</label>
+          <input type="date" name="date" id="date"/>
+        </div>
+        <div>
+          <label for="passport">Passport</label>
+          <input type="file" name="file" id="file"/>
+        </div>
+        <div>
+          <label for="city">Where would you like to travel</label>
+          <select name="cities" id="cities">
+            <option value="choose">Choose one</option>
+            <option value="Cairo">Cairo</option>
+            <option value="Alexandria">Alexandria</option>
+            <option value="Aswan">Aswan</option>
+            <option value="Ismalia">Ismalia</option>
+            <option value="Giza">Giza</option>
+             <option value="Luxor">Luxor</option>
+            <option value="Asyut">Asyut</option>
+            <option value="Sharm El-Sheikh">Sharm El-Sheikh</option>
+            <option value="Hurghada">Hurghada</option>
+          </select>
+        </div>
+        <div>
+          <label for="">Please check the services that you need </label>
+          <div>
+            <input
+              type="checkbox"
+              name="Airline-tickets"
+              id="Airline-tickets"/>
+            <label for="Airline-tickets" class="inline_label"
+              >Airline tickets</label>
+          </div>
+          <div>
+           <input type="checkbox" name="Rental-car" id="Rental-car" />
+            <label for="Rental-car" class="inline_label">Rental car</label>
+          </div>
+         <div>
+           <input type="checkbox" name="Hotel-accommodations" id="Hotel-accommodations" />
+            <label for="Hotel-accommodations" class="inline_label">Hotel accommodations</label>
+          </div>
+        </div>
+      </div>
+      <input type="submit" name="submit" id="submit" />
+      <input type="reset" name="reset" id="reset" />
+    </form>
+  </body>
+</html>
